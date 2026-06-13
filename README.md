@@ -1,16 +1,20 @@
-## Hi there 👋
+# Selam! Ben Aras 👋
 
-<!--
-**arascoskun0/arascoskun0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+## 📈 GitHub İstatistiklerim
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=arascoskun0&show_icons=true&theme=tokyonight&count_private=true" alt="Aras's GitHub Stats" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=arascoskun0&layout=compact&theme=tokyonight" alt="Top Langs" />
+</p>
+
+---
+
+## 🌐 Bağlantılar
+
+* 🌍 Web Sitem: [arascoskun.dev](https://arascoskun.dev)
+* 💻 GitHub: [@arascoskun0](https://github.com/arascoskun0)
