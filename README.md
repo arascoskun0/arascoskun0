@@ -5,11 +5,11 @@
 ## 📈 GitHub İstatistiklerim
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=arascoskun0&show_icons=true&theme=tokyonight&count_private=true" alt="Aras's GitHub Stats" />
+  <img src="https://github-stats-extended.vercel.app/api?username=arascoskun0&show_icons=true&theme=tokyonight&count_private=true" alt="Aras's GitHub Stats" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=arascoskun0&layout=compact&theme=tokyonight" alt="Top Langs" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=arascoskun0&layout=compact&theme=tokyonight" alt="Top Langs" />
 </p>
 
 ---
