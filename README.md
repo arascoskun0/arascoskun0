@@ -18,4 +18,4 @@
 
 * 🌍 Web Sitem: [arascoskun.dev](https://arascoskun.dev)
 * 💻 GitHub: [@arascoskun0](https://github.com/arascoskun0)
-* Pwnagotchi'm: [wifipwn3r](https://opwngrid.xyz/search/dfffa4d6bf3be3fc6d793fdfd7bd4aadcf9d52f635f1e55f68de6cdc24b0401b)
+* ( ⚆_⚆) Pwnagotchi'm: [wifipwn3r](https://opwngrid.xyz/search/88bb5aa1e4eb87043c9fd35c65ed520c54cb0fe23abe6aec8b1d759c22e7894b)
