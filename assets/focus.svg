@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="196" viewBox="0 0 900 196" fill="none">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="0" y2="196" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1a1b26"/>
+      <stop offset="100%" stop-color="#16161e"/>
+    </linearGradient>
+    <linearGradient id="accent1" x1="0" y1="0" x2="284" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f7768e"/>
+      <stop offset="100%" stop-color="#e0af68"/>
+    </linearGradient>
+    <linearGradient id="accent2" x1="0" y1="0" x2="284" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7dcfff"/>
+      <stop offset="100%" stop-color="#bb9af7"/>
+    </linearGradient>
+    <linearGradient id="accent3" x1="0" y1="0" x2="284" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9ece6a"/>
+      <stop offset="100%" stop-color="#7aa2f7"/>
+    </linearGradient>
+    <style>
+      .mono {
+        font-family: 'JetBrains Mono', 'Fira Code', 'SF Mono', ui-monospace, Menlo, Monaco, Consolas, monospace;
+      }
+      .sans {
+        font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      }
+    </style>
+  </defs>
+
+  <!-- Card 1: Cybersecurity & Linux -->
+  <g transform="translate(0, 0)">
+    <rect x="0.75" y="0.75" width="286.5" height="194.5" rx="14" fill="url(#cardBg)" stroke="#292e42" stroke-width="1.5"/>
+    <rect x="24" y="0" width="240" height="3" rx="1.5" fill="url(#accent1)"/>
+    <!-- Shield icon -->
+    <g transform="translate(24, 26)">
+      <rect width="42" height="42" rx="10" fill="#24283b" stroke="#f7768e" stroke-opacity="0.45"/>
+      <path d="M21 10 L31 14 V22 C31 28 26.8 32.2 21 34.5 C15.2 32.2 11 28 11 22 V14 Z" fill="none" stroke="#f7768e" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M17.5 22 L20 24.5 L25 19" fill="none" stroke="#e0af68" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <text x="262" y="42" text-anchor="end" class="mono" font-size="11" fill="#565f89">01</text>
+    <text x="24" y="96" class="sans" font-size="16" font-weight="700" fill="#c0caf5">Siber Güvenlik &amp; Linux</text>
+    <text x="24" y="114" class="mono" font-size="11" fill="#f7768e">Cybersecurity &amp; Linux</text>
+    <text x="24" y="140" class="sans" font-size="12.5" fill="#9aa5ce">Sistemleri anlamak, terminal</text>
+    <text x="24" y="158" class="sans" font-size="12.5" fill="#9aa5ce">araçları ve güvenli ağ yapıları.</text>
+    <text x="24" y="179" class="mono" font-size="10.5" fill="#565f89">Terminal • Networking • Security</text>
+  </g>
+
+  <!-- Card 2: Arduino & Raspberry Pi -->
+  <g transform="translate(306, 0)">
+    <rect x="0.75" y="0.75" width="286.5" height="194.5" rx="14" fill="url(#cardBg)" stroke="#292e42" stroke-width="1.5"/>
+    <rect x="24" y="0" width="240" height="3" rx="1.5" fill="url(#accent2)"/>
+    <!-- Chip icon -->
+    <g transform="translate(24, 26)">
+      <rect width="42" height="42" rx="10" fill="#24283b" stroke="#7dcfff" stroke-opacity="0.45"/>
+      <rect x="13" y="13" width="16" height="16" rx="3" fill="none" stroke="#7dcfff" stroke-width="2"/>
+      <circle cx="21" cy="21" r="2.5" fill="#bb9af7"/>
+      <g stroke="#bb9af7" stroke-width="1.8" stroke-linecap="round">
+        <line x1="17" y1="8.5" x2="17" y2="12.5"/>
+        <line x1="25" y1="8.5" x2="25" y2="12.5"/>
+        <line x1="17" y1="29.5" x2="17" y2="33.5"/>
+        <line x1="25" y1="29.5" x2="25" y2="33.5"/>
+        <line x1="8.5" y1="17" x2="12.5" y2="17"/>
+        <line x1="8.5" y1="25" x2="12.5" y2="25"/>
+        <line x1="29.5" y1="17" x2="33.5" y2="17"/>
+        <line x1="29.5" y1="25" x2="33.5" y2="25"/>
+      </g>
+    </g>
+    <text x="262" y="42" text-anchor="end" class="mono" font-size="11" fill="#565f89">02</text>
+    <text x="24" y="96" class="sans" font-size="16" font-weight="700" fill="#c0caf5">Arduino &amp; Raspberry Pi</text>
+    <text x="24" y="114" class="mono" font-size="11" fill="#7dcfff">Embedded Systems</text>
+    <text x="24" y="140" class="sans" font-size="12.5" fill="#9aa5ce">Mikrodenetleyiciler, sensörler</text>
+    <text x="24" y="158" class="sans" font-size="12.5" fill="#9aa5ce">ve mini Linux bilgisayar projeleri.</text>
+    <text x="24" y="179" class="mono" font-size="10.5" fill="#565f89">GPIO • Sensors • DIY Hardware</text>
+  </g>
+
+  <!-- Card 3: Robotics & Automation -->
+  <g transform="translate(612, 0)">
+    <rect x="0.75" y="0.75" width="286.5" height="194.5" rx="14" fill="url(#cardBg)" stroke="#292e42" stroke-width="1.5"/>
+    <rect x="24" y="0" width="240" height="3" rx="1.5" fill="url(#accent3)"/>
+    <!-- Robot icon -->
+    <g transform="translate(24, 26)">
+      <rect width="42" height="42" rx="10" fill="#24283b" stroke="#9ece6a" stroke-opacity="0.45"/>
+      <line x1="21" y1="9" x2="21" y2="14" stroke="#7aa2f7" stroke-width="2" stroke-linecap="round"/>
+      <circle cx="21" cy="8.5" r="2" fill="#9ece6a"/>
+      <rect x="11" y="14" width="20" height="16" rx="4" fill="none" stroke="#9ece6a" stroke-width="2"/>
+      <circle cx="17" cy="21" r="2" fill="#7dcfff"/>
+      <circle cx="25" cy="21" r="2" fill="#7dcfff"/>
+      <line x1="16" y1="26" x2="26" y2="26" stroke="#7aa2f7" stroke-width="1.8" stroke-linecap="round"/>
+      <line x1="8" y1="22" x2="11" y2="22" stroke="#9ece6a" stroke-width="2" stroke-linecap="round"/>
+      <line x1="31" y1="22" x2="34" y2="22" stroke="#9ece6a" stroke-width="2" stroke-linecap="round"/>
+    </g>
+    <text x="262" y="42" text-anchor="end" class="mono" font-size="11" fill="#565f89">03</text>
+    <text x="24" y="96" class="sans" font-size="16" font-weight="700" fill="#c0caf5">Robotik &amp; Otomasyon</text>
+    <text x="24" y="114" class="mono" font-size="11" fill="#9ece6a">Robotics &amp; Automation</text>
+    <text x="24" y="140" class="sans" font-size="12.5" fill="#9aa5ce">Fikirleri fiziksel prototiplere</text>
+    <text x="24" y="158" class="sans" font-size="12.5" fill="#9aa5ce">dönüştürmek ve deney yapmak.</text>
+    <text x="24" y="179" class="mono" font-size="10.5" fill="#565f89">Prototyping • Build • Experiment</text>
+  </g>
+</svg>
